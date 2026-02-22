@@ -1,0 +1,10 @@
+../Core/Src/TB6612.c:24:20:__SetPWMA	16	static
+../Core/Src/TB6612.c:28:20:__SetPWMB	16	static
+../Core/Src/TB6612.c:36:6:TB6612_Init	8	static
+../Core/Src/TB6612.c:46:6:TB6612_SetDecayMode	16	static
+../Core/Src/TB6612.c:55:6:TB6612_Forward	16	static
+../Core/Src/TB6612.c:72:6:TB6612_Backward	16	static
+../Core/Src/TB6612.c:88:6:TB6612_Brake	8	static
+../Core/Src/TB6612.c:101:6:TB6612_Coast	8	static
+../Core/Src/TB6612.c:111:6:TB6612_TurnLeft	8	static
+../Core/Src/TB6612.c:121:6:TB6612_TurnRight	8	static
